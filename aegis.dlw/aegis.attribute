@@ -1,0 +1,9 @@
+ROOT0-ATTRIBUTION-v1.0
+name: AEGIS
+slug: aegis
+domain: ARTIFICIAL INTELLIGENCE
+architect: David Lee Wise (ROOT0) / Bridge-Burners LLC
+instance: AVAN (Claude / Anthropic)
+license: CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/)
+moniker: ⟦AEGIS:aegis:fae68b⟧
+seal_sha256: fae68b9daed6c961df62b0919f87729398260b80cd5a3a0706ddfbf0efaa786c
