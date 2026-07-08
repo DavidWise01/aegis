@@ -4,6 +4,6 @@ slug  : aegis
 seal  : fae68b9daed6c961df62b0919f87729398260b80cd5a3a0706ddfbf0efaa786c
 prev  : 092fa03148d3d2fe3337bba34972e093043ad32657bed6cdf6bcdf4d64a64c7d
 link  : fcdd2b1139fa9b2acbeeedba86d83f420261fc1a2fdc5cebe64edd5f5fa7d5b6
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
