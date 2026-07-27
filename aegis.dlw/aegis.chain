@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 346
 slug  : aegis
 seal  : fae68b9daed6c961df62b0919f87729398260b80cd5a3a0706ddfbf0efaa786c
-prev  : 7ab76c4d233f8c4ab4a7eaa252d26a3c1471401135f1a3973e1921a7423df4c3
-link  : 46ff06ad64a8a90ad04db94e676c36c700e87a8e606311807f13341904a74c84
-head  : f7444724835fd968bd2eac85811f9fa823a18d20a57907b4fade8d96b70b5409
+prev  : ea651d92f0c77ce537ac5e3bb4126e0f7dbd1c1067361160d7761e7b7b70fe04
+link  : 4af83bdf0b5dac962d222ab3984029dce7b3afc7c3f021089ea7f33ce2eb2151
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
